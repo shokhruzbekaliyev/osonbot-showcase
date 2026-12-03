@@ -10,7 +10,7 @@ Users describe the bot they want in plain language. Osonbot generates the bot, r
 
 ## Results
 
-1,200+ registered users, 610 bots created, paying customers.
+Live product with paying customers.
 
 ## How it is built
 
